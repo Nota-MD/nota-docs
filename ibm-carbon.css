@@ -76,6 +76,19 @@ body {
   letter-spacing: 0;
 }
 
+.nota-notice {
+  margin: 0 0 2rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--docs-border);
+  border-left: 3px solid var(--docs-link);
+  background: var(--docs-subtle);
+  color: var(--docs-text);
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  text-align: left;
+  text-wrap: pretty;
+}
+
 .nota-carbon-header {
   position: fixed;
   z-index: 100;
